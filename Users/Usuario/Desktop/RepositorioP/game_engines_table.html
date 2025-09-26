@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparación de Motores de Juegos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 25px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .table-container {
+            overflow-x: auto;
+            padding: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        th {
+            background: linear-gradient(135deg, #a8edea, #fed6e3);
+            color: #2d3748;
+            font-weight: 600;
+            padding: 20px 15px;
+            text-align: left;
+            font-size: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .aspect-header {
+            background: linear-gradient(135deg, #d299c2, #fef9d3);
+            font-weight: 700;
+            width: 300px;
+            min-width: 300px;
+        }
+
+        .unity-header {
+            background: linear-gradient(135deg, #ffeaa7, #fab1a0);
+        }
+
+        .godot-header {
+            background: linear-gradient(135deg, #a8e6cf, #88d8c0);
+        }
+
+        .unreal-header {
+            background: linear-gradient(135deg, #cea2fd, #b39ddb);
+        }
+
+        .cryengine-header {
+            background: linear-gradient(135deg, #ffb3ba, #ff9999);
+        }
+
+        td {
+            padding: 18px 15px;
+            border-bottom: 1px solid #e2e8f0;
+            vertical-align: top;
+            line-height: 1.6;
+        }
+
+        .aspect-cell {
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            font-weight: 600;
+            color: #2d3748;
+            width: 300px;
+            min-width: 300px;
+        }
+
+        .unity-cell {
+            background: linear-gradient(135deg, #fff9e6, #fef3e0);
+            border-left: 4px solid #fab1a0;
+        }
+
+        .godot-cell {
+            background: linear-gradient(135deg, #f0fff4, #e6fffa);
+            border-left: 4px solid #88d8c0;
+        }
+
+        .unreal-cell {
+            background: linear-gradient(135deg, #f7f3ff, #f0ebff);
+            border-left: 4px solid #b39ddb;
+        }
+
+        .cryengine-cell {
+            background: linear-gradient(135deg, #fff5f5, #ffe6e6);
+            border-left: 4px solid #ff9999;
+        }
+
+        tr:hover td {
+            transform: translateY(-2px);
+            transition: transform 0.3s ease;
+        }
+
+        .highlight {
+            background: linear-gradient(135deg, #ffd89b, #19547b);
+            color: white;
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+
+        .success-badge {
+            background: linear-gradient(135deg, #a8e6cf, #56ab2f);
+            color: white;
+            padding: 2px 6px;
+            border-radius: 10px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        .footer {
+            background: linear-gradient(135deg, #f093fb, #f5576c);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            th, td {
+                padding: 12px 8px;
+                font-size: 0.9rem;
+            }
+            
+            .aspect-cell {
+                min-width: 200px;
+                width: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎮 Comparación de Motores de Juegos</h1>
+            <p>Unity • Godot • Unreal Engine • CryEngine</p>
+        </div>
+        
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th class="aspect-header">Aspecto</th>
+                        <th class="unity-header">Unity</th>
+                        <th class="godot-header"> Godot</th>
+                        <th class="unreal-header"> Unreal Engine</th>
+                        <th class="cryengine-header"> CryEngine</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="aspect-cell"> Plataformas soportadas</td>
+                        <td class="unity-cell">Windows, macOS, Linux; móviles (iOS, Android); consolas (PlayStation, Xbox, Nintendo Switch); Web (WebGL); VR/AR</td>
+                        <td class="godot-cell">Windows, macOS, Linux; Android; iOS; Web (HTML5); algunas posibilidades en consolas mediante proveedores externos</td>
+                        <td class="unreal-cell">Windows, macOS, Linux; móviles; consolas; VR/AR; también aplicable para cine, simulación, arquitectura</td>
+                        <td class="cryengine-cell">Windows, Linux; consolas; móviles; también adapta hardware moderno para gráficos avanzados; usado para PC AAA</td>
+                    </tr>
+                    <tr>
+                        <td class="aspect-cell">Lenguajes de programación</td>
+                        <td class="unity-cell">Principalmente C#</span>; soporte visual scripting; anteriormente UnityScript (obsoleto)</td>
+                        <td class="godot-cell">GDScript</span> (parecido a Python), C#, C++ (extensiones), Visual Scripting</td>
+                        <td class="unreal-cell">C++</span>, Blueprints</span> (scripting visual), otros lenguajes según uso</td>
+                        <td class="cryengine-cell">C++</span> principal; también Lua; C# en algunas versiones</td>
+                    </tr>
+                    <tr>
+                        <td class="aspect-cell">Licencias y costos</td>
+                        <td class="unity-cell">Licencias gratuitas (Unity Personal) y de pago (Pro, Enterprise); costos dependen de ingresos</td>
+                        <td class="godot-cell">TOTALMENTE LIBRE</span> - Código abierto bajo licencia MIT, sin regalías, uso comercial gratuito</td>
+                        <td class="unreal-cell">Gratuito hasta cierto nivel de ingresos; después cobran regalías; licencias personalizadas disponibles</td>
+                        <td class="cryengine-cell">Modelo comercial; licencia con acceso al código fuente; costos para uso comercial según escala</td>
+                    </tr>
+                    <tr>
+                        <td class="aspect-cell">Gráficos</td>
+                        <td class="unity-cell">Soporta 2D y 3D; buenos efectos con render pipelines (HDRP/URP), shaders, partículas, iluminación avanzada</td>
+                        <td class="godot-cell">Soporta 2D y 3D; ha mejorado mucho recientemente; efectos modernos; renderizado Vulkan</td>
+                        <td class="unreal-cell">MUY ALTO NIVEL</span> - Preferido para juegos AAA; efectos realistas, iluminación, sombras, reflexiones</td>
+                        <td class="cryengine-cell">ALTO NIVEL</span> - Especialista en entornos naturalistas, vegetación, distancia de visión, detalles altos</td>
+                    </tr>
+                    <tr>
+                        <td class="aspect-cell">Facilidad de uso</td>
+                        <td class="unity-cell">PRINCIPIANTES- Accesible para intermedios; muchas herramientas y tutoriales; proyectos simples no requieren alta experiencia</td>
+                        <td class="godot-cell">MUY BUENA- Excelente para principiantes e independientes; interfaz limpia; ideal para desarrollos pequeños</td>
+                        <td class="unreal-cell">INTERMEDIO-AVANZADO- Mayor curva de aprendizaje; ideal para calidad AAA; Blueprints facilita el desarrollo</td>
+                        <td class="cryengine-cell">AVANZADO</span> - Orientado a desarrolladores con experiencia en gráficos; puede ser difícil para principiantes</td>
+                    </tr>
+                    <tr>
+                        <td class="aspect-cell">Comunidad y soporte</td>
+                        <td class="unity-cell">Gran comunidad; Asset Store; soporte profesional para licencias Pro/Enterprise; documentación extensa</td>
+                        <td class="godot-cell">Comunidad activa; proyecto open source; buena documentación; soporte via foros y GitHub</td>
+                        <td class="unreal-cell">Comunidad muy grande; recursos educativos abundantes; soporte de Epic Games; foros y cursos</td>
+                        <td class="cryengine-cell">Comunidad más pequeña pero técnica; documentación disponible; menos tutoriales independientes</td>
+                    </tr>
+                    <tr>
+                        <td class="aspect-cell">Herramientas y extensiones</td>
+                        <td class="unity-cell">Asset Store; visual scripting; AR/VR; optimización; render pipelines; animación; integración servicios</td>
+                        <td class="godot-cell">Asset Library comunitaria; extensiones; GUI built-in; físicas; sistemas de nodos y escenas</td>
+                        <td class="unreal-cell">Marketplace; Blueprints; cinematografía; simulaciones; iluminación; física avanzada; control versiones</td>
+                        <td class="cryengine-cell">Herramientas potentes de renderizado; físicas; efectos ambientales; shaders; optimización gráficos</td>
+                    </tr>
+                    <tr>
+                        <td class="aspect-cell">Casos de éxito</td>
+                        <td class="unity-cell"><strong>Among Us</strong>, <strong>Pokémon GO</strong>, <strong>Cuphead</strong>, <strong>Genshin Impact</strong> - Muy popular en móviles</td>
+                        <td class="godot-cell">Principalmente juegos indie; <strong>Deponia</strong> (versión Godot); muchos prototipos conocidos</td>
+                        <td class="unreal-cell"><strong>Fortnite</strong>, <strong>Gears of War</strong>, <strong>BioShock</strong>, <strong>The Last of Us</strong> - Muchísimos AAA</td>
+                        <td class="cryengine-cell"><strong>Crysis</strong>, <strong>Sniper: Ghost Warrior 2</strong>, <strong>Kingdom Come: Deliverance</strong> - Grandes entornos</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <div class="footer">
+            ✨ Comparación actualizada • Elige el motor perfecto para tu próximo proyecto
+        </div>
+    </div>
+</body>
+</html>
